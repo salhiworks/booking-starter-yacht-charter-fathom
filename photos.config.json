@@ -1,0 +1,17 @@
+{
+  "photos": [
+    { "name": "sea", "master": "sea", "ratio": "16:9", "width": 2688, "widths": [900, 1400, 1900, 2688], "quality": 60 },
+    { "name": "sea-tall", "master": "sea-tall", "ratio": "9:16", "width": 1520, "widths": [520, 860, 1200, 1520], "quality": 54 },
+    { "name": "sloop", "master": "sloop", "ratio": "16:9", "width": 2688, "widths": [900, 1400, 1900, 2688], "quality": 58 },
+    { "name": "wheel", "master": "wheel", "ratio": "4:5", "width": 1300, "widths": [520, 900, 1300], "quality": 48 },
+    { "name": "sunset", "master": "sunset", "ratio": "21:9", "width": 2600, "widths": [900, 1500, 2600], "quality": 56 },
+    { "name": "teak", "master": "teak", "ratio": "1400:682", "width": 1800, "widths": [1100, 1500, 1800], "quality": 33 },
+    { "name": "coil", "master": "coil", "ratio": "1:1", "width": 1000, "widths": [480, 800, 1000], "quality": 42, "alpha": true },
+    { "name": "calm", "master": "calm", "ratio": "3:4", "width": 1000, "widths": [480, 740, 1000], "quality": 46 },
+    { "name": "breeze", "master": "breeze", "ratio": "4:3", "width": 1800, "widths": [640, 1100, 1800], "quality": 48 },
+    { "name": "gale", "master": "gale", "ratio": "3:4", "width": 1000, "widths": [480, 740, 1000], "quality": 44 },
+    { "name": "dusk", "master": "dusk", "ratio": "16:9", "width": 2600, "widths": [900, 1500, 2600], "quality": 56 },
+    { "name": "dock", "master": "dock", "ratio": "4:3", "width": 1800, "widths": [640, 1100, 1800], "quality": 36 },
+    { "name": "bow", "master": "bow", "ratio": "2:3", "width": 1100, "widths": [520, 800, 1100], "quality": 40 }
+  ]
+}

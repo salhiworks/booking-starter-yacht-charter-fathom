@@ -1,0 +1,4 @@
+/* The packaged dashboard keeps its own design; the site brings only its accent, per appearance
+   (INTEGRATION.md §10). Text on it must read at 4.5:1 or more in both. */
+:root .pbe-admin[data-mode='light'] { --pbe-accent: #0b3a57; --pbe-accent-text: #ffffff; } /* 12:1 on white, 12:1 */
+:root .pbe-admin[data-mode='dark'] { --pbe-accent: #e9c89b; --pbe-accent-text: #06283d; } /* 11.1:1 on #18181b, 9.6:1 */

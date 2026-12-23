@@ -1,0 +1,77 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Water, from deep to shallow */
+  --abyss: #06283d;
+  --deep: #0b3550;
+  --shallow: #5fa8a6;
+  --shoal: #c5dfdc;
+  --shelf: #dfedeb;
+  --chalk: #f4f6f5;
+
+  /* Page */
+  --paper: var(--chalk);
+  --raised: #ffffff;
+  --ink: var(--abyss);
+  --soft: #1f3f52; /* reading text on chalk */
+  --muted: #476274; /* small text: 4.5:1 or more on chalk and on --shelf */
+  --line: #c4d0d3;
+  --dark: var(--abyss);
+  --on-dark: var(--chalk);
+  --on-dark-muted: #a9c1ca;
+  --danger: #a8321f;
+
+  --accent: #e9c89b;
+  --on-accent: #06283d;
+  --accent-ink: #766549;
+  --accent-light: #e9c89b;
+
+  /* Type */
+  --font-display: 'Julius Sans One', 'Gill Sans', 'Trebuchet MS', sans-serif;
+  --font-text: 'Reddit Sans Variable', 'Gill Sans', system-ui, sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 3.9vw, 4.5rem);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--chalk);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #6d8794; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: var(--shelf);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--abyss);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--bk-bg);
+  --bk-head-ink: var(--bk-ink);
+  --bk-head-line: transparent;
+  --bk-summary-bg: var(--shelf);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: transparent;
+  --bk-veil: rgb(4 24 37 / 0.72);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: 0.01em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 400;
+  --bk-label-size: 0.875rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 36%; /* split layout: the brand pane's width */
+}
+/* The Live Demo's floating bar sits over the foot of the first screen: that screen gets shorter by its height. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
