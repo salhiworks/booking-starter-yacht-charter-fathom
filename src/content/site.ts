@@ -16,7 +16,7 @@ export const siteContent = defineSiteContent({
       label: 'Brand',
       description: 'Your name or logo and your colour.',
       fields: [
-        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header, in capitals.', default: 'Meridian & Wake', maxLength: 28, required: true },
+        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header, in capitals.', default: 'Meridian & Wake', maxLength: 40, required: true },
         { type: 'image', id: 'brand.logo', label: 'Logo', help: 'Optional. Replaces the name in the header. It sits on dark water, so use a light version.', default: null, aspectRatio: 4 },
         { type: 'color', id: 'brand.accent', label: 'Brand colour', help: 'The Book buttons and the course on the chart. Text on it is chosen for you.', default: '#e9c89b' },
       ],

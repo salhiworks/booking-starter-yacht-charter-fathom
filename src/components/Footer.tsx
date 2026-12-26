@@ -11,6 +11,9 @@ const YEAR = new Date().getFullYear();
 /** The deep again: the way back up, the small print, and the name right across the bottom. */
 export function Footer({ values, business, onBook }: { values: SiteValues; business: Business | null; onBook: StartBooking }) {
   const name = business?.name ?? values['brand.wordmark'];
+  // A short name has wider letters on average: it gets a little more room, so it never leaves the screen.
+  const size = values['brand.wordmark'].length;
+  const letters = size < 15 ? Math.max(size * 1.14, 9) : size;
   return (
     <footer className="site-footer">
       <div className="site-footer__top">
@@ -30,7 +33,7 @@ export function Footer({ values, business, onBook }: { values: SiteValues; busin
           </ul>
         </nav>
       </div>
-      <p className="site-footer__name" aria-hidden="true" style={{ '--letters': values['brand.wordmark'].length } as CSSProperties}>
+      <p className="site-footer__name" aria-hidden="true" style={{ '--letters': letters } as CSSProperties}>
         {values['brand.wordmark']}
       </p>
       <div className="site-footer__small">
